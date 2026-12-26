@@ -1,0 +1,18 @@
+{
+  "repository": "BrewtBreaksFree/public-resources",
+  "visibility": "public",
+  "purpose": "Public-safe, individually approved downloadable viewer resources for Brewt Breaks Free.",
+  "policy": {
+    "private_production_repo_unchanged": true,
+    "private_media_bucket_unchanged": true,
+    "automatic_import": false,
+    "future_scenery_pictures": "individually approved scenery-only pictures may be viewable and linkable from video descriptions",
+    "forbidden": [
+      "identifiable persons",
+      "personal screenshots",
+      "sensitive location data or EXIF",
+      "private production content"
+    ]
+  },
+  "resources": []
+}
